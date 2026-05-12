@@ -11,7 +11,7 @@ First and foremost, make sure that Docker is installed and working properly in t
 💡 Check the Dockerfile added in the repository. According the instructions provided in the file, comment and uncomment the mentioned lines to setup the docker image and container either to train or test the model at a time.
 
 Clone the repository:
-git clone https://github.com/souvikmajumder26/Land-Cover-Semantic-Segmentation-PyTorch.git
+git clone 
 Change to the project directory:
 cd Land-Cover-Semantic-Segmentation-PyTorch
 Build the image from the Dockerfile:
@@ -30,7 +30,7 @@ If Docker is not installed in the system, follow the below methods to set up and
 
 💻 Setup (Without 🐳 Docker)
 Clone the repository:
-git clone https://github.com/souvikmajumder26/Land-Cover-Semantic-Segmentation-PyTorch.git
+git clone https://github.com/praashr/Land-Cover-Semantic-Segmentation-PyTorch.git
 Change to the project directory:
 cd Land-Cover-Semantic-Segmentation-PyTorch
 Setting up programming environment to run the project:
